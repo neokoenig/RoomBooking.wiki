@@ -1,8 +1,8 @@
 <table class="table table-condensed">
 			<thead>
 				<tr>
-					<th>ID</th>
-					<th>Current Value</th> 
+					<th>Settings ID</th>
+					<th>Default Value</th> 
 		 
 				</tr>
 			</thead>
