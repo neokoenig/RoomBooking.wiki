@@ -1,4 +1,4 @@
-## Initial Installation 
+### Initial Installation 
 
 1. Download https://github.com/neokoenig/RoomBooking/archive/master.zip
 1. Unzip the contents of RoomBooking-master into your web root
@@ -8,7 +8,7 @@
 1. Select "All non-migrated" from the migrate dropdown and click "Get Migrating!" - this will populate your database with the default tables and default configuration
 1. Now reload your application by visiting ```http://[YOURDOMAIN]/?reload=design&password=roombooking``` - you'll see some default locations have been set up. A default Admin user will have been created too.
 
-## Logging in for the first time
+### Logging in for the first time
 
 1. Login using ```admin@domain.com```, and ```roombooking100```
 1. Go to Settings > Users from the dropdown menu on the top right corner and create a new admin user for yourself 
