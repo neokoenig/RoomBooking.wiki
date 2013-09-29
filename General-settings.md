@@ -1,3 +1,5 @@
+Some of these are probably superfluous with the introduction of roles and permissions, but they can be handy. You may want to disable the facility for editing settings via the web interface completely (even for administrators etc.) 
+ 
 <table>
 	<thead>
 		<tr>
@@ -50,7 +52,7 @@
 		</tr>
 		<tr>
 			<td><strong>usejavascriptfromCDN</strong><br />
-			Use Javascript Libraries and CSS from CDN whereever possible</td>
+			Use Javascript Libraries and CSS from CDN where-ever possible</td>
 			<td>1</td>
 			
 		</tr>
