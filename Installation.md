@@ -4,7 +4,7 @@
 1. Unzip the contents of RoomBooking-master into your web root
 1. Create a datasource in Railo/ColdFusion administrator called ```roombooking``` (this is the default, and changeable in config/settings.cfm);
 1. Visit the following URL: 
-```http://[YOURDOMAIN]/rewrite.cfm?controller=wheels&action=wheels&view=plugins&name=dbmigrate ```
+```http://[YOURDOMAIN]/rewrite.cfm?controller=wheels&action=wheels&view=plugins&name=dbmigrate ``` (you should be taken here by default, but just in case!)
 1. Select "All non-migrated" from the migrate dropdown and click "Get Migrating!" - this will populate your database with the default tables and default configuration
 1. Now reload your application by visiting ```http://[YOURDOMAIN]/?reload=design&password=roombooking``` - you'll see some default locations have been set up. A default Admin user will have been created too.
 
