@@ -9,7 +9,7 @@
 			<tbody> 
 			  
 				<tr>
-					<td><strong>allowLocations</strong><br>setting to zero will disable the facility to edit all locations via the web interface</td>
+					<td><strong>allowLocations</strong><br>setting to zero will disable the facility to edit all locations via the web interface, irrespective of user permission level</td>
 					<td>1</td> 
 					 
 				</tr> 
@@ -21,13 +21,13 @@
 				</tr> 
 			  
 				<tr>
-					<td><strong>showlocationcolours</strong><br>Whether to display calendar entries with their location colour</td>
+					<td><strong>showlocationcolours</strong><br>Whether to display calendar entries with their location colour - you might want to disable this if you're using a custom CSS file to provide colours via location class name</td>
 					<td>1</td> 
 					 
 				</tr> 
 			  
 				<tr>
-					<td><strong>showlocationfilter</strong><br>Whether to show the Location Filter Bar on the Main Calendar Page</td>
+					<td><strong>showlocationfilter</strong><br>Whether to show the Location Filter Bar on the Main Calendar Page - you might want to remove this if you've only ever got one location</td>
 					<td>1</td> 
 					 
 				</tr> 
