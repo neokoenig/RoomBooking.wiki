@@ -11,7 +11,7 @@ Some of these are probably superfluous with the introduction of roles and permis
 	<tbody>
 		<tr>
 			<td><strong>allowSettings</strong><br />
-			Warning - setting to zero will disable the facility to edit all settings via the web interface, and will only be editable via the database directly</td>
+			Warning - setting to zero will disable the facility to edit all settings via the web interface, and will only be editable via the database directly, irrespective of individual user permissions.</td>
 			<td>1</td>
 			
 		</tr>
@@ -28,7 +28,7 @@ Some of these are probably superfluous with the introduction of roles and permis
 		</tr>
 		<tr>
 			<td><strong>sitedescription</strong><br />
-			Site Meta Description</td>
+			Site Meta Description, appears in site meta tag, and also in RSS/data feeds where appropriate</td>
 			<td>Room Booking System</td>
 			
 		</tr>
@@ -52,7 +52,7 @@ Some of these are probably superfluous with the introduction of roles and permis
 		</tr>
 		<tr>
 			<td><strong>usejavascriptfromCDN</strong><br />
-			Use Javascript Libraries and CSS from CDN where-ever possible</td>
+			Use Javascript Libraries and CSS from CDN where-ever possible; disabling will force usage of only local libraries</td>
 			<td>1</td>
 			
 		</tr>
@@ -64,7 +64,7 @@ Some of these are probably superfluous with the introduction of roles and permis
 		</tr>
 		<tr>
 			<td><strong>wheelsErrorEmailFromAddress</strong><br />
-			Production mode error email address (from)</td>
+			Production mode error email address (from) nb currently disabled due to bug in wheels 1.2RC1</td>
 			<td>error@domain.com</td>
 			
 		</tr>
@@ -76,7 +76,7 @@ Some of these are probably superfluous with the introduction of roles and permis
 		</tr>
 		<tr>
 			<td><strong>wheelsErrorEmailToAddress</strong><br />
-			Production mode error email address (to)</td>
+			Production mode error email address (to) nb currently disabled due to bug in wheels 1.2RC1</td>
 			<td>error@domain.com</td>
 			
 		</tr>
