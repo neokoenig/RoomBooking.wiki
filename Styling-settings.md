@@ -14,7 +14,7 @@
 				</tr> 
 			  
 				<tr>
-					<td><strong>bootstraptheme</strong><br>Current bootstrap bootswatch theme to use - requires using CDN option</td>
+					<td><strong>bootstraptheme</strong><br>Current bootstrap bootswatch theme to use - requires using CDN option: simply set this to a string as specified in the bootstrap theme names below for it to be the default for all users.</td>
 					<td>cosmo</td> 
 					 
 				</tr> 
