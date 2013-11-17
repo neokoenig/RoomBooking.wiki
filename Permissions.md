@@ -51,4 +51,4 @@ Allows a user to update their own details - sometimes you may want to restrict w
 
 **viewRoomBooking**
 
-View Room Booking Details - this allows a user to see the actual event details (other than time and title) on the main event modal window
+View Room Booking Details - this allows a user to see the actual event details (other than time and title) on the main event modal window: this permission also provides access to the list view, as the list view exposes booking details data.
