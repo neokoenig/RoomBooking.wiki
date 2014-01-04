@@ -6,3 +6,4 @@ Welcome to the RoomBooking wiki!
 * [[Settings]]
 * [[Permissions]]
 * [[Demo Mode]]
+* [[Syndicating Data]]
