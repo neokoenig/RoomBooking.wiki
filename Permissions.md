@@ -31,11 +31,11 @@ Allow access to User Accounts - grant with care: this allows access to edit all 
 
 **allowAPI**
 
-Reserved for future use - this doesn't exist yet, but will determine which roles can access data via API like functions 
+Whether to allow access to data feeds generally
 
 **allowiCal**
 
-Reserved for future use - this doesn't exist yet, but will determine which roles can access iCAL feeds
+Whether to allow ical for that role
 
 **allowRoomBooking**
 
@@ -43,7 +43,7 @@ Allow Facility to create events - this is probably the main permission of note: 
 
 **allowRSS**
 
-Reserved for future use  - this doesn't exist yet, but will determine which roles can access RSS feeds
+Whether to allow RSS for that role
 
 **updateOwnAccount**
 
