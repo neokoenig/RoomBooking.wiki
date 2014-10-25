@@ -10,8 +10,11 @@ Assuming you've setup your installation via git, then you should be able to merg
 **/stylesheets/custom.css** - if you've made any additions to this file, take note of them.
 
 #### Database:
-
+Pre 1.1:
 All database changes are done via the DBMigrate plugin: ensure your site is in design mode and then click on DBMigrate in the footer: click "Get Migrating!" to patch your database to the latest version if required. This should be done/check on all releases.
+
+Version 1.1:
+DBMigrate removed - run the .sql file in /install/
 
 #### Restart
 
