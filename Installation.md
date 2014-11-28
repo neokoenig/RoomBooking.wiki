@@ -1,3 +1,10 @@
+### Installation for 1.1
+1. Download https://github.com/neokoenig/RoomBooking/archive/master.zip
+1. Unzip the contents of RoomBooking-master into your web root
+1. Create a datasource in Railo/ColdFusion administrator called ```roombooking``` (this is the default, and changeable in config/settings.cfm later after the installation);
+1. Go to /install/, and check everything is green. This will allow you to create an initial admin user.
+1. Delete /install/ when done, and reload your application by visiting ```http://[YOURDOMAIN]/?reload=design&password=roombooking```
+
 ### Initial Installation Pre 1.1
 
 1. Download https://github.com/neokoenig/RoomBooking/archive/master.zip
@@ -16,10 +23,3 @@
 1. Go to Settings > Configuration from the dropdown menu on the top right corner and configure each setting appropriately. In particular, make sure you update the error & site email addresses. [NB broken in wheels 1.2RC1]
 1. Go to Settings > Locations, and delete the locations there if they aren't appropriate. They're there to give you a starting point. In order for events to display, you'll need at least one location.
 1. Lastly, you probably want to change the reloadpassword in config/settings.cfm, and when you're happy with how it's running, change the environment from design to production in config/environment.cfm
-
-### Installation for 1.1
-1. Download https://github.com/neokoenig/RoomBooking/archive/master.zip
-1. Unzip the contents of RoomBooking-master into your web root
-1. Create a datasource in Railo/ColdFusion administrator called ```roombooking``` (this is the default, and changeable in config/settings.cfm later after the installation);
-1. Go to /install/, and check everything is green. This will allow you to create an initial admin user.
-1. Delete /install/ when done, and reload your application by visiting ```http://[YOURDOMAIN]/?reload=design&password=roombooking```
