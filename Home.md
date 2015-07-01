@@ -1,7 +1,1 @@
-Welcome to the RoomBooking wiki!
-
-* [[Installation]]
-* [[Upgrading]]
-* [[Authentication & Roles]]
-* [[Demo Mode]]
-* [[Syndicating Data]]
+Everything's moved - see [roombooking.readme.io](http://roombooking.readme.io)
